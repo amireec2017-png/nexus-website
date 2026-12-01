@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MED CARE | Nexus</title>
+<meta name="description" content="MED CARE من Nexus: برنامج إدارة وحسابات للقطاع الطبي. خصم 10% في ديسمبر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.wrap{width:min(1140px,100%);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.35}
+.site-head{position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;gap:24px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:1.3rem}
+.logo-mark{width:38px;height:38px;display:grid;place-items:center;font-weight:800}
+.links{display:flex;gap:28px;font-weight:600;margin-inline-start:auto}
+.nav-cta{font-weight:700;padding:8px 18px}
+.menu-btn{display:none;background:none;border:1px solid currentColor;color:inherit;border-radius:8px;padding:4px 12px;font:inherit;cursor:pointer;margin-inline-start:auto}
+.btn{display:inline-block;padding:13px 26px;font-weight:700;transition:transform .15s,background .15s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:16px}
+.hero-p{font-size:1.12rem;max-width:560px;margin-bottom:30px}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.02em;margin-bottom:12px}
+.stats{display:flex;gap:32px;margin-top:40px;flex-wrap:wrap}
+.stats strong{display:block;font-size:1.7rem;font-family:var(--display);line-height:1.2}
+.stats span{font-size:.9rem}
+.mock{padding:22px;min-width:0}
+.mock-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;font-weight:700}
+.mock-head small{font-weight:500;font-size:.78rem;opacity:.7}
+.mock table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.95rem}
+.mock td{padding:7px 0}
+.mock td:last-child{text-align:left;font-family:var(--num,inherit)}
+.mock .sub td,.mock .total td{font-weight:800}
+.bars{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:16px}
+.bars i{flex:1;display:block}
+.sec{padding-block:80px}
+.sec-head{margin-bottom:36px}
+.sec h2{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-bottom:6px}
+.lead{max-width:600px}
+.grid{display:grid;gap:20px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr);align-items:stretch}
+.card,.feat,.plan{min-width:0;position:relative}
+.ico{font-size:1.8rem;margin-bottom:10px;line-height:1}
+.card h3,.feat h3,.plan h3{font-size:1.15rem;margin-bottom:6px}
+.card ul{margin-top:12px;padding-inline-start:18px;font-size:.92rem}
+.plan{display:flex;flex-direction:column}
+.plan p{flex:1}
+.price{font-size:2rem;font-weight:800;font-family:var(--display);margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.price small{font-size:.85rem;font-weight:600}
+.btn-plan{margin-top:20px;width:100%}
+.badge{position:absolute;top:-12px;inset-inline-start:20px;font-size:.75rem;font-weight:700;padding:2px 12px}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;padding:12px 14px;width:100%}
+form button{border:none;cursor:pointer;font:inherit;font-weight:700}
+.form-msg{font-weight:700}
+.site-foot{padding-block:28px;text-align:center;font-size:.9rem}
+:focus-visible{outline:3px solid var(--focus,#2b7fff);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:900px){
+  .g4{grid-template-columns:1fr 1fr}
+  .g3,.hero-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-grid{gap:36px}
+}
+@media (max-width:760px){
+  .links{display:none;position:absolute;top:70px;inset-inline:0;flex-direction:column;gap:14px;padding:16px max(16px,env(safe-area-inset-right,0px)) 20px max(16px,env(safe-area-inset-left,0px))}
+  .links.open{display:flex}
+  .menu-btn{display:block}
+  .nav-cta{display:none}
+  .sec{padding-block:56px}
+  .stats{gap:22px}
+}
+@media (max-width:520px){.g4{grid-template-columns:1fr}}
+
+:root{--bg:#f7f5f0;--text:#1a2233;--muted:#5d6577;--navy:#14294b;--navy2:#1d3a66;--gold:#b08a3e;--line:#ddd6c8;--card:#fff;
+--display:"Noto Kufi Arabic",serif;--body:"Noto Sans Arabic",system-ui,sans-serif;--focus:#b08a3e;color-scheme:light}
+.site-head{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.logo-mark{background:var(--gold);color:var(--navy);border-radius:4px}
+.links a:hover{color:#e6cf9c}
+.nav-cta{border:1px solid var(--gold);color:#e6cf9c;border-radius:4px}
+.links{background:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding-block:80px 90px;background-image:linear-gradient(180deg,var(--navy),var(--navy2))}
+.eyebrow{color:#e6cf9c}
+.hl{color:#e6cf9c}
+.hero-p{color:#c9d3e4}
+.btn{border-radius:4px}
+.btn-main{background:var(--gold);color:var(--navy)}
+.btn-alt{border:1px solid rgba(255,255,255,.5);color:#fff}
+.stats{border-top:1px solid rgba(255,255,255,.18);padding-top:24px}
+.stats strong{color:#e6cf9c}
+.stats span{color:#c9d3e4}
+.mock{background:#fffdf8;color:var(--text);border-radius:4px;box-shadow:0 20px 50px rgba(0,0,0,.35);border-top:4px solid var(--gold)}
+.mock td{border-bottom:1px solid var(--line)}
+.mock .total td{border-bottom:3px double var(--text)}
+.mock .neg{color:#9b2c2c}
+.bars i{background:var(--navy2);border-radius:2px 2px 0 0}
+.bars i:last-child{background:var(--gold)}
+.sec-head{border-inline-start:4px solid var(--gold);padding-inline-start:16px}
+.sec h2{color:var(--navy)}
+.lead,.card p,.card ul,.feat p,.plan p{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px}
+.card h3{color:var(--navy)}
+.features{background:#efebe2}
+.feat{padding:8px 0;border-top:2px solid var(--navy);padding-top:18px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px}
+.plan.featured{border:2px solid var(--navy)}
+.badge{background:var(--gold);color:var(--navy);border-radius:3px}
+.price{color:var(--navy)}
+.price small{color:var(--muted)}
+.btn-plan{background:var(--navy);color:#fff}
+.contact{background:var(--card)}
+input,select,textarea{border:1px solid var(--line);border-radius:4px;background:#fbfaf6;color:var(--text)}
+.form-msg{color:#2f6b3a}
+.site-foot{background:var(--navy);color:#c9d3e4}
+@media (max-width:760px){.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats strong{font-size:1.4rem}}
+.mc-tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:.78rem;padding:1px 10px;border-radius:3px;margin-bottom:10px}
+.offer-bar{background:var(--gold);color:var(--navy);text-align:center;font-weight:700;padding:8px 16px;font-size:.95rem}
+.offer-bar a{text-decoration:underline}
+.mc-hero{padding-block:60px 40px}
+.slides{display:grid}
+.slide{grid-area:1/1;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;opacity:0;visibility:hidden;transition:opacity .6s}
+.slide.is-on{opacity:1;visibility:visible}
+.slide-art{display:grid;place-items:center}
+.mc-big{width:min(240px,60vw);aspect-ratio:1;border-radius:40px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px var(--gold),0 24px 60px rgba(0,0,0,.35)}
+.mc-big svg{width:62%}
+.big-num{font-family:var(--display);font-weight:800;font-size:clamp(4rem,12vw,8rem);color:#e6cf9c;line-height:1}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:28px}
+.dots button{width:12px;height:12px;border-radius:50%;border:1px solid #e6cf9c;background:transparent;cursor:pointer;padding:0}
+.dots button.on{background:var(--gold);border-color:var(--gold)}
+.alt{background:#efebe2}
+.video-box{aspect-ratio:16/9;background:var(--navy);border-radius:4px;border-top:4px solid var(--gold);overflow:hidden;box-shadow:0 20px 50px rgba(20,41,75,.25)}
+.video-box iframe,.video-box video{width:100%;height:100%;border:0;display:block}
+.video-ph{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#c9d3e4;text-align:center;padding:16px}
+.video-ph strong{color:#fff;font-size:1.4rem;font-family:var(--display)}
+.play{width:76px;height:76px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:1.8rem;margin-bottom:8px;padding-inline-start:6px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px;cursor:zoom-in;transition:transform .15s}
+.shot:hover{transform:translateY(-3px)}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:2px}
+.shot-ph{aspect-ratio:16/10;display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(45deg,#f3efe6 0 12px,#ece6d9 12px 24px);color:var(--navy);font-weight:700;border-radius:2px;line-height:1.5}
+.shot-ph small{color:var(--muted);font-weight:500}
+.shot figcaption{text-align:center;font-weight:600;color:var(--navy);padding-top:8px;font-size:.95rem}
+.feats .feat h3{color:var(--navy)}
+.offer-sec{background:var(--navy);color:#fff}
+.offer-card{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;border:2px solid var(--gold);border-radius:4px;padding:36px}
+.offer-sec h2{color:#fff;font-size:clamp(1.5rem,3.2vw,2.2rem)}
+.offer-sec p{color:#c9d3e4}
+.countdown{display:flex;gap:12px;margin-top:16px}
+.countdown div{background:rgba(255,255,255,.08);border:1px solid rgba(230,207,156,.4);border-radius:4px;min-width:74px;text-align:center;padding:8px 6px}
+.countdown b{display:block;font-size:1.7rem;color:#e6cf9c;font-family:var(--display);font-variant-numeric:tabular-nums;line-height:1.3}
+.countdown span{font-size:.85rem;color:#c9d3e4}
+.lightbox{position:fixed;inset:0;background:rgba(10,18,35,.88);display:grid;place-items:center;z-index:50;padding:16px}
+.lightbox[hidden]{display:none!important}
+#lbInner{width:min(1000px,100%)}
+#lbInner img,#lbInner .shot-ph{width:100%;max-height:85vh;object-fit:contain;font-size:1.5rem}
+.lb-close{position:absolute;top:14px;inset-inline-end:16px;background:var(--gold);color:var(--navy);border:0;border-radius:50%;width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+@media (max-width:900px){.slide{grid-template-columns:1fr}.slide-art{display:none}.shots{grid-template-columns:1fr 1fr}.offer-card{grid-template-columns:1fr}}
+@media (max-width:520px){.shots{grid-template-columns:1fr}.offer-card{padding:24px}}
+</style>
+</head>
+<body>
+<div class="offer-bar" id="offerBar">🎉 عرض ديسمبر: خصم <strong>10%</strong> على MED CARE لحد 31 ديسمبر 2026 · <a href="#offer">التفاصيل</a></div>
+<header class="site-head">
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><span class="logo-mark">N</span><span class="logo-text">Nexus</span></a>
+    <nav class="links" id="links">
+      <a href="index.html">الرئيسية</a>
+      <a href="#video">الفيديو</a>
+      <a href="#screens">صور البرنامج</a>
+      <a href="#features">المميزات</a>
+      <a href="#offer">العرض</a>
+    </nav>
+    <a href="index.html?product=MED%20CARE#contact" class="nav-cta">اطلب عرض تجريبي</a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
+  </div>
+</header>
+
+<!-- ===== الإعلانات (Banner) ===== -->
+<section class="hero mc-hero" id="top">
+  <div class="wrap">
+    <div class="slides" id="slides">
+      <div class="slide is-on">
+        <div class="slide-copy">
+          <p class="eyebrow">منتج جديد من Nexus</p>
+          <h1>MED CARE<br><span class="hl">إدارة وحسابات القطاع الطبي في برنامج واحد</span></h1>
+          <p class="hero-p">نص إعلاني مؤقت: عرّف عميلك في سطرين بالمشكلة اللي MED CARE بيحلها.</p>
+          <div class="actions"><a href="#offer" class="btn btn-main">استفيد بخصم 10%</a><a href="#video" class="btn btn-alt">شوف الفيديو</a></div>
+        </div>
+        <div class="slide-art" aria-hidden="true"><span class="mc-big"><svg viewBox="0 0 48 48"><rect x="17" y="5" width="14" height="38" rx="3" fill="#14294b"/><rect x="5" y="17" width="38" height="14" rx="3" fill="#14294b"/><path d="M9 24h9l3-6 5 12 3-6h10" fill="none" stroke="#b08a3e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      </div>
+      <div class="slide">
+        <div class="slide-copy">
+          <p class="eyebrow">إعلان 2 (مؤقت)</p>
+          <h1>خصم <span class="hl">10%</span> طول شهر ديسمبر</h1>
+          <p class="hero-p">اشترك قبل 31 ديسمبر واستفيد بالخصم على أول سنة.</p>
+          <div class="actions"><a href="index.html?product=MED%20CARE#contact" class="btn btn-main">احجز دلوقتي</a></div>
+        </div>
+        <div class="slide-art" aria-hidden="true"><span class="big-num">10%</span></div>
+      </div>
+      <div class="slide">
+        <div class="slide-copy">
+          <p class="eyebrow">إعلان 3 (مؤقت)</p>
+          <h1>تقارير مالية <span class="hl">جاهزة بضغطة زر</span></h1>
+          <p class="hero-p">مكان لإعلان تالت: ميزة قوية، رأي عميل، أو صورة من البرنامج.</p>
+          <div class="actions"><a href="#screens" class="btn btn-main">شوف صور البرنامج</a></div>
+        </div>
+        <div class="slide-art" aria-hidden="true"><span class="big-num">📊</span></div>
+      </div>
+    </div>
+    <div class="dots" id="dots" role="tablist" aria-label="الإعلانات"></div>
+  </div>
+</section>
+
+<!-- ===== الفيديو ===== -->
+<section id="video" class="sec">
+  <div class="wrap">
+    <div class="sec-head"><h2>فيديو تعريفي بالبرنامج</h2><p class="lead">في دقايق هتعرف MED CARE بيعمل إيه وإزاي يسهّل شغلك.</p></div>
+    <div class="video-box" id="videoBox">
+      <!-- لما الفيديو يجهز: هيتحط هنا مكان الـ placeholder -->
+      <div class="video-ph"><span class="play">▶</span><strong>الفيديو قريبًا</strong><span>جاري تجهيز الفيديو التعريفي</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صور من البرنامج ===== -->
+<section id="screens" class="sec alt">
+  <div class="wrap">
+    <div class="sec-head"><h2>صور من البرنامج</h2><p class="lead">اضغط على أي صورة عشان تكبرها.</p></div>
+    <div class="shots">
+      <!-- لما الصور تجهز: كل مربع هيتبدل بـ <img src="images/medcare/shot-1.png" alt="..."> -->
+      <figure class="shot"><div class="shot-ph">صورة 1<br><small>الشاشة الرئيسية</small></div><figcaption>الشاشة الرئيسية</figcaption></figure>
+      <figure class="shot"><div class="shot-ph">صورة 2<br><small>تسجيل بيانات</small></div><figcaption>تسجيل البيانات</figcaption></figure>
+      <figure class="shot"><div class="shot-ph">صورة 3<br><small>الفواتير</small></div><figcaption>الفواتير</figcaption></figure>
+      <figure class="shot"><div class="shot-ph">صورة 4<br><small>المخزون</small></div><figcaption>المخزون</figcaption></figure>
+      <figure class="shot"><div class="shot-ph">صورة 5<br><small>التقارير</small></div><figcaption>التقارير</figcaption></figure>
+      <figure class="shot"><div class="shot-ph">صورة 6<br><small>الإعدادات والصلاحيات</small></div><figcaption>الصلاحيات</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== المميزات ===== -->
+<section id="features" class="sec">
+  <div class="wrap">
+    <div class="sec-head"><h2>مميزات MED CARE</h2><p class="lead">النصوص دي أمثلة مؤقتة لحد ما توصلنا المميزات الحقيقية.</p></div>
+    <div class="grid g3 feats">
+      <div class="feat"><div class="ico">🩺</div><h3>ملفات المرضى</h3><p>بيانات كل مريض وزياراته ومدفوعاته في مكان واحد.</p></div>
+      <div class="feat"><div class="ico">📅</div><h3>المواعيد والحجوزات</h3><p>تنظيم مواعيد الأطباء والعيادات بسهولة.</p></div>
+      <div class="feat"><div class="ico">🧾</div><h3>الفواتير والتحصيل</h3><p>فواتير الخدمات والتأمين الطبي ومتابعة المديونيات.</p></div>
+      <div class="feat"><div class="ico">💊</div><h3>المخزون الطبي</h3><p>الأدوية والمستلزمات مع تواريخ الصلاحية وحد الطلب.</p></div>
+      <div class="feat"><div class="ico">📊</div><h3>تقارير مالية</h3><p>إيرادات كل قسم وطبيب، وقائمة دخل جاهزة.</p></div>
+      <div class="feat"><div class="ico">🔒</div><h3>صلاحيات وأمان</h3><p>صلاحيات لكل مستخدم ونسخ احتياطي تلقائي.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== عرض ديسمبر ===== -->
+<section id="offer" class="sec offer-sec">
+  <div class="wrap">
+    <div class="offer-card">
+      <div>
+        <span class="mc-tag">عرض لفترة محدودة</span>
+        <h2>خصم <span class="hl">10%</span> على MED CARE طول شهر ديسمبر</h2>
+        <p>العرض ساري لحد <strong>31 ديسمبر 2026</strong>. باقي على نهاية العرض:</p>
+        <div class="countdown" id="countdown" aria-live="polite"><div><b id="cd-d">--</b><span>يوم</span></div><div><b id="cd-h">--</b><span>ساعة</span></div><div><b id="cd-m">--</b><span>دقيقة</span></div></div>
+      </div>
+      <a href="index.html?product=MED%20CARE#contact" class="btn btn-main">احجز الخصم دلوقتي</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot"><div class="wrap">© 2026 Nexus Accounting Software. كل الحقوق محفوظة.</div></footer>
+
+<div class="lightbox" id="lightbox" hidden><button class="lb-close" id="lbClose" aria-label="إغلاق">✕</button><div id="lbInner"></div></div>
+
+<script>
+const mb=document.getElementById('menuBtn'),lk=document.getElementById('links');
+mb.addEventListener('click',()=>lk.classList.toggle('open'));
+lk.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>lk.classList.remove('open')));
+
+// الإعلانات: تتغير لوحدها كل 6 ثواني
+const slides=[...document.querySelectorAll('.slide')],dots=document.getElementById('dots');let cur=0,timer;
+slides.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','إعلان '+(i+1));b.onclick=()=>{show(i);restart()};dots.appendChild(b)});
+function show(i){slides[cur].classList.remove('is-on');dots.children[cur].classList.remove('on');cur=i;slides[cur].classList.add('is-on');dots.children[cur].classList.add('on')}
+function restart(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show((cur+1)%slides.length),6000)}
+show(0);restart();
+
+// تكبير الصور
+const lb=document.getElementById('lightbox'),lbi=document.getElementById('lbInner');
+document.querySelectorAll('.shot').forEach(f=>f.addEventListener('click',()=>{const c=f.firstElementChild.cloneNode(true);lbi.innerHTML='';lbi.appendChild(c);lb.hidden=false}));
+document.getElementById('lbClose').onclick=()=>lb.hidden=true;
+lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
+
+// العد التنازلي، والعرض بيختفي لوحده بعد 31 ديسمبر
+const end=new Date('2027-01-01T00:00:00+02:00');
+function tick(){const ms=end-new Date();if(ms<=0){document.getElementById('offerBar').hidden=true;document.getElementById('offer').hidden=true;document.querySelectorAll('.mc-tag-offer').forEach(x=>x.hidden=true);return}
+const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+document.getElementById('cd-d').textContent=d;document.getElementById('cd-h').textContent=h;document.getElementById('cd-m').textContent=m}
+tick();setInterval(tick,30000);
+</script>
+</body>
+</html>
