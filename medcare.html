@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MED CARE | Nexus</title>
-<meta name="description" content="MED CARE من Nexus: نظام الحسابات المتخصص للعيادات والمراكز الطبية. خصم 10% في ديسمبر.">
+<meta name="description" content="MED CARE من Nexus: نظام الحسابات المتخصص للعيادات والمراكز الطبية. خصم 10% لحد آخر يناير.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap">
@@ -175,7 +175,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
 </style>
 </head>
 <body>
-<div class="offer-bar" id="offerBar">🎉 عرض ديسمبر: خصم <strong>10%</strong> على MED CARE لحد 31 ديسمبر 2026 · <a href="#offer">التفاصيل</a></div>
+<div class="offer-bar" id="offerBar">🎉 عرض يناير: خصم <strong>10%</strong> على MED CARE لحد 31 يناير 2027 · <a href="#offer">التفاصيل</a></div>
 <header class="site-head">
   <div class="wrap nav">
     <a href="index.html" class="logo"><span class="logo-mark">N</span><span class="logo-text">Nexus</span></a>
@@ -207,11 +207,11 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
       <div class="slide">
         <div class="slide-copy">
           <p class="eyebrow">بمناسبة الإطلاق</p>
-          <h1>خصم <span class="hl">10%</span> طول شهر ديسمبر</h1>
+          <h1>خصم <span class="hl">10%</span> لحد آخر شهر يناير</h1>
           <p class="hero-p">ركّز مع المريض… وخلّي الحسابات علينا 💙</p>
           <div class="actions"><a href="https://wa.me/201553337668?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D9%8A%D8%AF%20%D9%83%D9%8A%D8%B1" class="btn btn-main" target="_blank" rel="noopener">كلمنا على الواتساب</a></div>
         </div>
-        <div class="slide-art"><img src="images/medcare/05-december-offer.webp" alt="خصم 10% على ميد كير طول شهر ديسمبر" width="1080" height="1350"></div>
+        <div class="slide-art"><img src="images/medcare/01-problem.webp" alt="ميد كير: خلّي الحسابات علينا" width="1080" height="1350"></div>
       </div>
       <div class="slide">
         <div class="slide-copy">
@@ -272,14 +272,14 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
   </div>
 </section>
 
-<!-- ===== عرض ديسمبر ===== -->
+<!-- ===== عرض يناير ===== -->
 <section id="offer" class="sec offer-sec">
   <div class="wrap">
     <div class="offer-card">
       <div>
         <span class="mc-tag">عرض لفترة محدودة</span>
-        <h2>خصم <span class="hl">10%</span> على MED CARE طول شهر ديسمبر</h2>
-        <p>العرض ساري لحد <strong>31 ديسمبر 2026</strong>. باقي على نهاية العرض:</p>
+        <h2>خصم <span class="hl">10%</span> على MED CARE لحد آخر شهر يناير</h2>
+        <p>العرض ساري لحد <strong>31 يناير 2027</strong>. باقي على نهاية العرض:</p>
         <div class="countdown" id="countdown" aria-live="polite"><div><b id="cd-d">--</b><span>يوم</span></div><div><b id="cd-h">--</b><span>ساعة</span></div><div><b id="cd-m">--</b><span>دقيقة</span></div></div>
       </div>
       <div class="offer-actions"><a href="https://wa.me/201553337668?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D9%8A%D8%AF%20%D9%83%D9%8A%D8%B1" class="btn btn-wa" target="_blank" rel="noopener">واتساب 01553337668</a><a href="index.html?product=MED%20CARE#contact" class="btn btn-alt">أو سيب بياناتك</a></div>
@@ -311,8 +311,8 @@ document.getElementById('lbClose').onclick=()=>lb.hidden=true;
 lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true});
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
 
-// العد التنازلي، والعرض بيختفي لوحده بعد 31 ديسمبر
-const end=new Date('2027-01-01T00:00:00+02:00');
+// العد التنازلي، والعرض بيختفي لوحده بعد 31 يناير
+const end=new Date('2027-02-01T00:00:00+02:00');
 function tick(){const ms=end-new Date();if(ms<=0){document.getElementById('offerBar').hidden=true;document.getElementById('offer').hidden=true;document.querySelectorAll('.mc-tag-offer').forEach(x=>x.hidden=true);return}
 const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
 document.getElementById('cd-d').textContent=d;document.getElementById('cd-h').textContent=h;document.getElementById('cd-m').textContent=m}
