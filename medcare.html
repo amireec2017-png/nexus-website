@@ -146,10 +146,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
 .wa-float:hover{transform:scale(1.08)}
 .wa-float svg{width:32px;height:32px}
 .video-box{aspect-ratio:16/9;background:var(--navy);border-radius:4px;border-top:4px solid var(--gold);overflow:hidden;box-shadow:0 20px 50px rgba(20,41,75,.25)}
-.video-box iframe,.video-box video{width:100%;height:100%;border:0;display:block}
-.video-ph{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#c9d3e4;text-align:center;padding:16px}
-.video-ph strong{color:#fff;font-size:1.4rem;font-family:var(--display)}
-.play{width:76px;height:76px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:1.8rem;margin-bottom:8px;padding-inline-start:6px}
+.video-box iframe,.video-box video{width:100%;height:100%;border:0;display:block;object-fit:contain;background:#000}
 .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .shot{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px;cursor:zoom-in;transition:transform .15s}
 .shot:hover{transform:translateY(-3px)}
@@ -230,10 +227,11 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
 <!-- ===== الفيديو ===== -->
 <section id="video" class="sec">
   <div class="wrap">
-    <div class="sec-head"><h2>فيديو تعريفي بالبرنامج</h2><p class="lead">في دقايق هتعرف MED CARE بيعمل إيه وإزاي يسهّل شغلك.</p></div>
+    <div class="sec-head"><h2>فيديو تعريفي بالبرنامج</h2><p class="lead">جولة جوه البرنامج في أقل من 3 دقايق: شوف MED CARE بيسهّل حسابات عيادتك إزاي.</p></div>
     <div class="video-box" id="videoBox">
-      <!-- لما الفيديو يجهز: هيتحط هنا مكان الـ placeholder -->
-      <div class="video-ph"><span class="play">▶</span><strong>الفيديو قريبًا</strong><span>جاري تجهيز الفيديو التعريفي</span></div>
+      <video controls playsinline preload="metadata" poster="videos/medcare/poster.webp" aria-label="فيديو تعريفي ببرنامج MED CARE">
+        <source src="videos/medcare/medcare-demo.mp4" type="video/mp4">
+      </video>
     </div>
   </div>
 </section>
