@@ -184,7 +184,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
     <div class="sec-head"><h2>منتجاتنا</h2><p class="lead">أربع برامج تشتغل مع بعض أو كل واحد لوحده.</p></div>
     <a class="mc-feature" href="medcare.html" aria-label="MED CARE: افتح صفحة المنتج">
       <span class="mc-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="17" y="5" width="14" height="38" rx="3" fill="#14294b"/><rect x="5" y="17" width="38" height="14" rx="3" fill="#14294b"/><path d="M9 24h9l3-6 5 12 3-6h10" fill="none" stroke="#b08a3e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span><span class="mc-tag">جديد<span class="mc-offer"> · خصم 10% في ديسمبر</span></span><h3>MED CARE</h3><p>نظام الحسابات المتخصص للعيادات والمراكز الطبية: سندات قبض وصرف، حصص الأطباء، وتقارير Excel.</p></span>
+      <span><span class="mc-tag">جديد<span class="mc-offer"> · خصم 10% لحد آخر يناير</span></span><h3>MED CARE</h3><p>نظام الحسابات المتخصص للعيادات والمراكز الطبية: سندات قبض وصرف، حصص الأطباء، وتقارير Excel.</p></span>
       <span class="btn btn-main mc-go">اعرف أكتر ←</span>
     </a>
     <div class="grid g4">
@@ -240,7 +240,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
 const mb=document.getElementById('menuBtn'),lk=document.getElementById('links');
 mb.addEventListener('click',()=>lk.classList.toggle('open'));
 lk.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>lk.classList.remove('open')));
-if(new Date()>=new Date('2027-01-01T00:00:00+02:00'))document.querySelectorAll('.mc-offer').forEach(x=>x.hidden=true);
+if(new Date()>=new Date('2027-02-01T00:00:00+02:00'))document.querySelectorAll('.mc-offer').forEach(x=>x.hidden=true);
 const pp=new URLSearchParams(location.search).get('product');if(pp){const o=[...document.getElementById('f-prod').options].find(x=>x.text===pp);if(o)o.selected=true;}
 document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMsg').hidden=false;e.target.reset();});
 </script>
