@@ -130,6 +130,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
 .mc-feature p{color:#c9d3e4}
 .mc-tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:.78rem;padding:1px 10px;border-radius:3px;margin-bottom:6px}
 .mc-go{white-space:nowrap}
+.pfa-icon{overflow:hidden}.pfa-icon img{width:62px;height:auto;border-radius:3px}
 @media (max-width:640px){.mc-feature{grid-template-columns:1fr;text-align:center;justify-items:center}}
 @media (max-width:760px){.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats strong{font-size:1.4rem}}</style>
 </head>
@@ -140,6 +141,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
     <nav class="links" id="links">
       <a href="#products">المنتجات</a>
       <a href="medcare.html">MED CARE</a>
+      <a href="pfa.html">كتاب PFA</a>
       <a href="#features">المميزات</a>
       <a href="#pricing">الأسعار</a>
       <a href="#contact">تواصل معنا</a>
@@ -187,6 +189,11 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
       <span><span class="mc-tag">جديد<span class="mc-offer"> · خصم 10% لحد آخر يناير</span></span><h3>MED CARE</h3><p>نظام الحسابات المتخصص للعيادات والمراكز الطبية: سندات قبض وصرف، حصص الأطباء، وتقارير Excel.</p></span>
       <span class="btn btn-main mc-go">اعرف أكتر ←</span>
     </a>
+    <a class="mc-feature pfa-feature" href="pfa.html" aria-label="كتاب Nexus PFA: افتح صفحة الكتاب">
+      <span class="mc-icon pfa-icon" aria-hidden="true"><img src="images/pfa/cover.jpg" alt="" width="62" height="88"></span>
+      <span><span class="mc-tag">جديد · كتاب + كورس</span><h3><span style="direction:ltr;unicode-bidi:isolate">Nexus PFA</span>: كورس المحاسب المالي المحترف بالإكسل</h3><p>22 درس و66 تمرين عملي، من المبادئ لحد الضريبة المؤجلة والتدفقات النقدية، مع أسئلة انترفيو حقيقية.</p></span>
+      <span class="btn btn-main mc-go">شوف الكتاب ←</span>
+    </a>
     <div class="grid g4">
       <article class="card p1"><div class="ico">📒</div><h3>الحسابات العامة</h3><p>دليل حسابات مرن، قيود يومية، ميزان مراجعة، وقوائم مالية.</p><ul><li>مراكز تكلفة</li><li>تقارير مرنه</li><li>إقفال الفترات</li></ul></article>
       <article class="card p2"><div class="ico">📦</div><h3>المخازن</h3><p>متابعة الأصناف والكميات وتكلفة المخزون لحظة بلحظة.</p><ul><li>متوسط مرجح / FIFO</li><li>تعدد المخازن</li><li>حد إعادة الطلب</li></ul></article>
@@ -226,7 +233,7 @@ input,select,textarea{border:1px solid var(--line);border-radius:4px;background:
       <input id="f-name" required placeholder="الاسم">
       <input id="f-phone" required type="tel" placeholder="رقم الموبايل" dir="rtl">
       <input id="f-co" placeholder="اسم الشركة">
-      <select id="f-prod"><option>المنتج اللي مهتم بيه</option><option>MED CARE</option><option>الحسابات العامة</option><option>المخازن</option><option>الرواتب</option><option>نقاط البيع والفواتير</option></select>
+      <select id="f-prod"><option>المنتج اللي مهتم بيه</option><option>MED CARE</option><option>كتاب Nexus PFA</option><option>الحسابات العامة</option><option>المخازن</option><option>الرواتب</option><option>نقاط البيع والفواتير</option></select>
       <textarea id="f-msg" rows="3" placeholder="رسالتك"></textarea>
       <button class="btn btn-main" type="submit">إرسال</button>
       <p class="form-msg" id="formMsg" hidden>شكرًا! هنتواصل معاك قريب ✅</p>
